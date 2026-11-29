@@ -1,25 +1,36 @@
 {
   "expo": {
-    "name": "mark-my-words",
+    "name": "Mark My Words",
     "slug": "mark-my-words",
     "version": "1.0.0",
-    "orientation": "portrait",
-    "icon": "./assets/icon.png",
-    "userInterfaceStyle": "light",
+    "orientation": "default",
+    "icon": "./assets/app-icon.png",
+    "userInterfaceStyle": "automatic",
+    "backgroundColor": "#213565",
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "app.markmywords"
     },
     "android": {
+      "package": "app.markmywords",
       "adaptiveIcon": {
-        "backgroundColor": "#E6F4FE",
-        "foregroundImage": "./assets/android-icon-foreground.png",
-        "backgroundImage": "./assets/android-icon-background.png",
-        "monochromeImage": "./assets/android-icon-monochrome.png"
+        "backgroundColor": "#1E1F24",
+        "foregroundImage": "./assets/app-icon.png"
       },
+      "softwareKeyboardLayoutMode": "resize",
       "predictiveBackGestureEnabled": false
     },
     "web": {
-      "favicon": "./assets/favicon.png"
-    }
+      "favicon": "./assets/app-icon.png",
+      "name": "Mark My Words",
+      "shortName": "Mark My Words",
+      "description": "A quiet place for your words. A free, open-source Markdown editor.",
+      "themeColor": "#213565",
+      "output": "single"
+    },
+    "plugins": [
+      "expo-sharing",
+      "expo-font"
+    ]
   }
 }
